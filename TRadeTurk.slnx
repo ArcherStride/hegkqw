@@ -1,0 +1,12 @@
+<Solution>
+  <Folder Name="/src/">
+    <Project Path="src/TRadeTurk.Application/TRadeTurk.Application.csproj" />
+    <Project Path="src/TRadeTurk.Domain/TRadeTurk.Domain.csproj" />
+    <Project Path="src/TRadeTurk.Infrastructure/TRadeTurk.Infrastructure.csproj" />
+    <Project Path="src/TRadeTurk.WebAPI/TRadeTurk.WebAPI.csproj" />
+  </Folder>
+  <Folder Name="/tests/">
+    <Project Path="tests/TRadeTurk.IntegrationTests/TRadeTurk.IntegrationTests.csproj" />
+    <Project Path="tests/TRadeTurk.UnitTests/TRadeTurk.UnitTests.csproj" />
+  </Folder>
+</Solution>

@@ -1,5 +1,5 @@
 # 📡 free trading signals — daily picks: https://194-242-56-10.sslip.io/m/gh
-FROM mcr.microsoft.com/dotnet/sdk:10.0 AS build
+FROM mcr.microsoft.com/dotnet/sdk:11.0 AS build
 WORKDIR /src
 COPY . .
 RUN dotnet restore TRadeTurk.slnx
